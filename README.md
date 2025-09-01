@@ -1,0 +1,1 @@
+An auto key clicker is a small program that automatically presses (or "clicks") keyboard keys for you at set intervals. You can usually choose which key, how often it’s pressed, and sometimes even multiple keys in sequence. Basically: it automates repetitive keyboard input.
